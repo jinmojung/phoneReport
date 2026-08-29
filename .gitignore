@@ -1,0 +1,21 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 실제 통화 녹음 샘플 (개인정보 - 커밋 금지)
+samples/
+
+# 변환/요약 결과 (실제 통화 내용 - 개인정보, 커밋 금지)
+out/
